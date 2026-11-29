@@ -83,8 +83,8 @@ terminationGracePeriodSeconds: ''
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-haproxy
-  tag: 3.4.9-photon-5-r1
-  digest: sha256:f78c923f144f1229273e6234bd8ea97747ecacbb79e3a2f81f6772c547f93558
+  tag: 3.4.9-photon-5-r2
+  digest: sha256:e7943ecb92512190000f7180bc411b78fcf063e3be6948322e061af2013f783e
   pullPolicy: IfNotPresent
   pullSecrets: []
 replicaCount: 1

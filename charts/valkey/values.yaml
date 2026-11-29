@@ -505,8 +505,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-redis-exporter
-    tag: 1.99.0-photon-5-r0
-    digest: sha256:0438a00ed4312e0a6d4918a5810ea40e90065b88c73cc403d2eae1d8ea69e927
+    tag: 1.99.0-photon-5-r1
+    digest: sha256:2c5661444346ad94ee7224414aca3caa211ac7ac394f0def576fc0806a5d3c58
     pullPolicy: IfNotPresent
     pullSecrets: []
   containerPorts:
@@ -613,8 +613,8 @@ volumePermissions:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-os-shell
-    tag: 5-photon-5-r111
-    digest: sha256:86be804d5bf7931325e571abbe5ae2d398caae3a8b3fe273e478022623345535
+    tag: 5-photon-5-r112
+    digest: sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3
     pullPolicy: IfNotPresent
     pullSecrets: []
   resourcesPreset: nano
@@ -628,8 +628,8 @@ kubectl:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-kubectl
-    tag: 1.37.3-photon-5-r0
-    digest: sha256:a34afebf8bf3b99cac63c1ff5d449b0cc66ce636c7451b95a00e91d3bab1330d
+    tag: 1.37.3-photon-5-r1
+    digest: sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07
     pullPolicy: IfNotPresent
     pullSecrets: []
   command:

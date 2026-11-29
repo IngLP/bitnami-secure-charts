@@ -1,6 +1,6 @@
 {
   "chart": "mongodb",
-  "content_fingerprint": "sha256:b693337524e4db82e55e727d66d62d2de9e98a322107282676eb921d5ad73122",
+  "content_fingerprint": "sha256:a85a03c4420cd4437abf2562b52e619492a40d76bb368f08a133d0c39484af48",
   "dependencies": [
     {
       "name": "common",
@@ -24,51 +24,51 @@
     },
     {
       "app_version": "1.37.3",
-      "image_revision": "0",
+      "image_revision": "1",
       "name": "kubectl",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:a34afebf8bf3b99cac63c1ff5d449b0cc66ce636c7451b95a00e91d3bab1330d",
+      "source_digest": "sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07",
       "source_image": "registry-1.docker.io/bitnamisecure/kubectl:latest",
-      "target_digest": "sha256:a34afebf8bf3b99cac63c1ff5d449b0cc66ce636c7451b95a00e91d3bab1330d",
+      "target_digest": "sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-kubectl",
-      "target_tag": "1.37.3-photon-5-r0"
+      "target_tag": "1.37.3-photon-5-r1"
     },
     {
       "app_version": "3.4.0",
-      "image_revision": "0",
+      "image_revision": "1",
       "name": "mcp-mongodb",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:84abb8f194383eba7ff5dc717ec5a7016c0f99c28742f92b0039f535e45a625b",
+      "source_digest": "sha256:3e5ca816959690c0c99890e933e059c4d4eeff79cc0c3f9d5bbc1ecbc9b6c540",
       "source_image": "registry-1.docker.io/bitnamisecure/mcp-mongodb:latest",
-      "target_digest": "sha256:84abb8f194383eba7ff5dc717ec5a7016c0f99c28742f92b0039f535e45a625b",
+      "target_digest": "sha256:3e5ca816959690c0c99890e933e059c4d4eeff79cc0c3f9d5bbc1ecbc9b6c540",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mcp-mongodb",
-      "target_tag": "3.4.0-photon-5-r0"
+      "target_tag": "3.4.0-photon-5-r1"
     },
     {
       "app_version": "9.0.8",
-      "image_revision": "1",
+      "image_revision": "2",
       "name": "mongodb",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:ac1bef15f3572da96a3fa0f2230dffa42e9ae5ded8c311bbb01a1ee6dba20eae",
+      "source_digest": "sha256:39c3c1bfc37af896906087ae0978a16274e1350440c9aa4abbc9a135db315ad4",
       "source_image": "registry-1.docker.io/bitnamisecure/mongodb:latest",
-      "target_digest": "sha256:ac1bef15f3572da96a3fa0f2230dffa42e9ae5ded8c311bbb01a1ee6dba20eae",
+      "target_digest": "sha256:39c3c1bfc37af896906087ae0978a16274e1350440c9aa4abbc9a135db315ad4",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mongodb",
-      "target_tag": "9.0.8-photon-5-r1"
+      "target_tag": "9.0.8-photon-5-r2"
     },
     {
       "app_version": "0.55.0",
-      "image_revision": "0",
+      "image_revision": "1",
       "name": "mongodb-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:e9bfa42c1c81f8a3931e9130a658909899b42b7905fd40a645d61a4cd2f52180",
+      "source_digest": "sha256:a72ad7e75a7057e27b8c4897a6f313b38fea9c6f0b7e999bff53d30bb7f4413d",
       "source_image": "registry-1.docker.io/bitnamisecure/mongodb-exporter:latest",
-      "target_digest": "sha256:e9bfa42c1c81f8a3931e9130a658909899b42b7905fd40a645d61a4cd2f52180",
+      "target_digest": "sha256:a72ad7e75a7057e27b8c4897a6f313b38fea9c6f0b7e999bff53d30bb7f4413d",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mongodb-exporter",
-      "target_tag": "0.55.0-photon-5-r0"
+      "target_tag": "0.55.0-photon-5-r1"
     },
     {
       "app_version": "1.31.10",
@@ -84,20 +84,20 @@
     },
     {
       "app_version": "5",
-      "image_revision": "111",
+      "image_revision": "112",
       "name": "os-shell",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:86be804d5bf7931325e571abbe5ae2d398caae3a8b3fe273e478022623345535",
+      "source_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
       "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
-      "target_digest": "sha256:86be804d5bf7931325e571abbe5ae2d398caae3a8b3fe273e478022623345535",
+      "target_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-os-shell",
-      "target_tag": "5-photon-5-r111"
+      "target_tag": "5-photon-5-r112"
     }
   ],
-  "mirror_revision": 4,
+  "mirror_revision": 5,
   "published": true,
   "source_digest": "sha256:8255080f80028e2a9cca680516044a345d26b0fae7b38910229171fc3cee0775",
   "upstream_version": "20.0.23",
-  "version": "20.0.23-inglp.r4"
+  "version": "20.0.23-inglp.r5"
 }

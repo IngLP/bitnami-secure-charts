@@ -25,8 +25,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-memcached
-  tag: 1.6.45-photon-5-r18
-  digest: sha256:2cd90ce963fc5d6b9c7fd13544f5ba0c75a369804bdd512b408afbd95c11b877
+  tag: 1.6.46-photon-5-r0
+  digest: sha256:986a9c719dbc6f8311f612d08adfda09bede49e8f3f22c62e9c5b013fc5136cb
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
@@ -203,8 +203,8 @@ volumePermissions:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-os-shell
-    tag: 5-photon-5-r111
-    digest: sha256:86be804d5bf7931325e571abbe5ae2d398caae3a8b3fe273e478022623345535
+    tag: 5-photon-5-r112
+    digest: sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3
     pullPolicy: IfNotPresent
     pullSecrets: []
   resourcesPreset: nano
