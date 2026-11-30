@@ -43,8 +43,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-postgresql
-  tag: 18.7.0-photon-5-r7
-  digest: sha256:319ccd1ba3604e2b7638dc4e54471e5d54b9c232c29dc000bb5f626ccef85dcf
+  tag: 18.7.0-photon-5-r9
+  digest: sha256:c5c2e2bddd4547517ad9c67eea9ac60066b259b56402ba40d162182ab552b442
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false

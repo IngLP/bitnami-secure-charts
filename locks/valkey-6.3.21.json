@@ -1,0 +1,79 @@
+{
+  "chart": "valkey",
+  "content_fingerprint": "sha256:179b9d37c79768a25392737d1a37ed84c893884e06ccf9e6fba0dd9cc2c77089",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "1.37.3",
+      "image_revision": "1",
+      "name": "kubectl",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07",
+      "source_image": "registry-1.docker.io/bitnamisecure/kubectl:latest",
+      "target_digest": "sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-kubectl",
+      "target_tag": "1.37.3-photon-5-r1"
+    },
+    {
+      "app_version": "5",
+      "image_revision": "112",
+      "name": "os-shell",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
+      "target_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-os-shell",
+      "target_tag": "5-photon-5-r112"
+    },
+    {
+      "app_version": "1.99.0",
+      "image_revision": "1",
+      "name": "redis-exporter",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:2c5661444346ad94ee7224414aca3caa211ac7ac394f0def576fc0806a5d3c58",
+      "source_image": "registry-1.docker.io/bitnamisecure/redis-exporter:latest",
+      "target_digest": "sha256:2c5661444346ad94ee7224414aca3caa211ac7ac394f0def576fc0806a5d3c58",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-redis-exporter",
+      "target_tag": "1.99.0-photon-5-r1"
+    },
+    {
+      "app_version": "9.1.4",
+      "image_revision": "2",
+      "name": "valkey",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:b43e0d0df536e8e14b89ede7623dc29a1f8f17fc288158acb69689fba0baf50e",
+      "source_image": "registry-1.docker.io/bitnamisecure/valkey:latest",
+      "target_digest": "sha256:b43e0d0df536e8e14b89ede7623dc29a1f8f17fc288158acb69689fba0baf50e",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-valkey",
+      "target_tag": "9.1.4-photon-5-r2"
+    },
+    {
+      "app_version": "9.1.4",
+      "image_revision": "1",
+      "name": "valkey-sentinel",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:ca3aea1bdc1bd1ef730c0dc0c5ba6c76d2d820644e36aaa858c66cf95a0332a3",
+      "source_image": "registry-1.docker.io/bitnamisecure/valkey-sentinel:latest",
+      "target_digest": "sha256:ca3aea1bdc1bd1ef730c0dc0c5ba6c76d2d820644e36aaa858c66cf95a0332a3",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-valkey-sentinel",
+      "target_tag": "9.1.4-photon-5-r1"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:1a885bc938f63fefae94c1a91fd3d242ae295c1886770c7f773424f096fa1521",
+  "upstream_version": "6.3.21",
+  "version": "6.3.21-inglp.r0"
+}

@@ -1,0 +1,55 @@
+{
+  "chart": "postgresql",
+  "content_fingerprint": "sha256:449f64009752277563bdb04cb36eeb30a5d52b652f953350159313836ec2abe2",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "5",
+      "image_revision": "112",
+      "name": "os-shell",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
+      "target_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-os-shell",
+      "target_tag": "5-photon-5-r112"
+    },
+    {
+      "app_version": "0.21.1",
+      "image_revision": "1",
+      "name": "postgres-exporter",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:cc7ff3cd6debb844cb3043dbd28307ad0ba4b4399793f4b17b67dfa8e27b0681",
+      "source_image": "registry-1.docker.io/bitnamisecure/postgres-exporter:latest",
+      "target_digest": "sha256:cc7ff3cd6debb844cb3043dbd28307ad0ba4b4399793f4b17b67dfa8e27b0681",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-postgres-exporter",
+      "target_tag": "0.21.1-photon-5-r1"
+    },
+    {
+      "app_version": "18.7.0",
+      "image_revision": "9",
+      "name": "postgresql",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:c5c2e2bddd4547517ad9c67eea9ac60066b259b56402ba40d162182ab552b442",
+      "source_image": "registry-1.docker.io/bitnamisecure/postgresql:latest",
+      "target_digest": "sha256:c5c2e2bddd4547517ad9c67eea9ac60066b259b56402ba40d162182ab552b442",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-postgresql",
+      "target_tag": "18.7.0-photon-5-r9"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:f59513cbb88626567a6e4084f22a7bc1d70e469efb6b54a0b12a304f284bedda",
+  "upstream_version": "18.12.31",
+  "version": "18.12.31-inglp.r0"
+}

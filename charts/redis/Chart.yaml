@@ -1,15 +1,15 @@
 annotations:
   fips: 'true'
-  images: "- name: kubectl\n  version: 1.37.2\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
+  images: "- name: kubectl\n  version: 1.37.3\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n\
     - name: redis\n  version: 8.10.3\n  image: registry-1.docker.io/bitnamisecure/redis:latest\n\
-    - name: redis-exporter\n  version: 1.98.0\n  image: registry-1.docker.io/bitnamisecure/redis-exporter:latest\n\
+    - name: redis-exporter\n  version: 1.99.0\n  image: registry-1.docker.io/bitnamisecure/redis-exporter:latest\n\
     - name: redis-sentinel\n  version: 8.10.3\n  image: registry-1.docker.io/bitnamisecure/redis-sentinel:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/redis:28.3.16
-  inglp.bitnami-secure-mirror/source-digest: sha256:0b9f7a04a941cd9fb4ed6b1110d105171bb29e19e3676187719f31b8dd78aecf
-  inglp.bitnami-secure-mirror/upstream-version: 28.3.16
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/redis:28.3.17
+  inglp.bitnami-secure-mirror/source-digest: sha256:cb35f9e9247136d4fced7917c8741b3170f167c3bd26d36b58a932b42b83f11d
+  inglp.bitnami-secure-mirror/upstream-version: 28.3.17
 apiVersion: v2
 appVersion: 8.10.3
 dependencies:
@@ -33,4 +33,4 @@ maintainers:
 name: redis
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/redis
-version: 28.3.16-inglp.r3
+version: 28.3.17-inglp.r0

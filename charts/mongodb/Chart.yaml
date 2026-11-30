@@ -1,17 +1,17 @@
 annotations:
   fips: 'true'
   images: "- name: kube-rbac-proxy\n  version: 0.23.1\n  image: registry-1.docker.io/bitnamisecure/kube-rbac-proxy:latest\n\
-    - name: kubectl\n  version: 1.37.2\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
-    - name: mcp-mongodb\n  version: 3.3.0\n  image: registry-1.docker.io/bitnamisecure/mcp-mongodb:latest\n\
+    - name: kubectl\n  version: 1.37.3\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
+    - name: mcp-mongodb\n  version: 3.4.0\n  image: registry-1.docker.io/bitnamisecure/mcp-mongodb:latest\n\
     - name: mongodb\n  version: 9.0.8\n  image: registry-1.docker.io/bitnamisecure/mongodb:latest\n\
-    - name: mongodb-exporter\n  version: 0.54.0\n  image: registry-1.docker.io/bitnamisecure/mongodb-exporter:latest\n\
-    - name: nginx\n  version: 1.31.9\n  image: registry-1.docker.io/bitnamisecure/nginx:latest\n\
+    - name: mongodb-exporter\n  version: 0.55.0\n  image: registry-1.docker.io/bitnamisecure/mongodb-exporter:latest\n\
+    - name: nginx\n  version: 1.31.10\n  image: registry-1.docker.io/bitnamisecure/nginx:latest\n\
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mongodb:20.0.23
-  inglp.bitnami-secure-mirror/source-digest: sha256:8255080f80028e2a9cca680516044a345d26b0fae7b38910229171fc3cee0775
-  inglp.bitnami-secure-mirror/upstream-version: 20.0.23
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mongodb:20.0.24
+  inglp.bitnami-secure-mirror/source-digest: sha256:7b48651a16d69b74fdd262581b247b7f49f6687d4823cc922bd312f91fcf0045
+  inglp.bitnami-secure-mirror/upstream-version: 20.0.24
 apiVersion: v2
 appVersion: 9.0.8
 dependencies:
@@ -38,4 +38,4 @@ maintainers:
 name: mongodb
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/mongodb
-version: 20.0.23-inglp.r5
+version: 20.0.24-inglp.r0

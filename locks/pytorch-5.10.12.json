@@ -1,0 +1,55 @@
+{
+  "chart": "pytorch",
+  "content_fingerprint": "sha256:d841292f8bf466522d3785a5f68106d39a804e6c177e1caf2340b7414f1413c0",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "2.56.1",
+      "image_revision": "2",
+      "name": "git",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:ff0daa0e9a03ec3b5e2fc89b9f677a804a5221436f2ff47cd6a42df9e3be7a78",
+      "source_image": "registry-1.docker.io/bitnamisecure/git:latest",
+      "target_digest": "sha256:ff0daa0e9a03ec3b5e2fc89b9f677a804a5221436f2ff47cd6a42df9e3be7a78",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-git",
+      "target_tag": "2.56.1-photon-5-r2"
+    },
+    {
+      "app_version": "5",
+      "image_revision": "112",
+      "name": "os-shell",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
+      "target_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-os-shell",
+      "target_tag": "5-photon-5-r112"
+    },
+    {
+      "app_version": "2.15.0",
+      "image_revision": "2",
+      "name": "pytorch",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:9097d18aee195100654db565441e1ab1f22a4079a995b4c1797887c980735d55",
+      "source_image": "registry-1.docker.io/bitnamisecure/pytorch:latest",
+      "target_digest": "sha256:9097d18aee195100654db565441e1ab1f22a4079a995b4c1797887c980735d55",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-pytorch",
+      "target_tag": "2.15.0-photon-5-r2"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:7c2a7f7f55e33600c5979741b91edd5138c9d2d4ec58639a0ed24a9147f39a0e",
+  "upstream_version": "5.10.12",
+  "version": "5.10.12-inglp.r0"
+}

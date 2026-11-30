@@ -1,15 +1,15 @@
 annotations:
   fips: 'true'
-  images: "- name: mariadb\n  version: 13.1.1\n  image: registry-1.docker.io/bitnamisecure/mariadb:latest\n\
+  images: "- name: mariadb\n  version: 13.1.2\n  image: registry-1.docker.io/bitnamisecure/mariadb:latest\n\
     - name: mysqld-exporter\n  version: 0.21.0\n  image: registry-1.docker.io/bitnamisecure/mysqld-exporter:latest\n\
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mariadb:28.1.8
-  inglp.bitnami-secure-mirror/source-digest: sha256:56a431fad85048e960c5fe843624516a8a2e39eca49aaac7bec3be5445b0aac2
-  inglp.bitnami-secure-mirror/upstream-version: 28.1.8
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mariadb:28.1.9
+  inglp.bitnami-secure-mirror/source-digest: sha256:2cacb9799e0b2cc74124301cc9a1e5627ba591767211d3861920c448474d7ada
+  inglp.bitnami-secure-mirror/upstream-version: 28.1.9
 apiVersion: v2
-appVersion: 13.1.1
+appVersion: 13.1.2
 dependencies:
 - name: common
   repository: https://inglp.github.io/bitnami-secure-charts
@@ -33,4 +33,4 @@ maintainers:
 name: mariadb
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/mariadb
-version: 28.1.8-inglp.r2
+version: 28.1.9-inglp.r1

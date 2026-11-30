@@ -1,15 +1,15 @@
 annotations:
   fips: 'true'
-  images: "- name: memcached\n  version: 1.6.45\n  image: registry-1.docker.io/bitnamisecure/memcached:latest\n\
+  images: "- name: memcached\n  version: 1.6.46\n  image: registry-1.docker.io/bitnamisecure/memcached:latest\n\
     - name: memcached-exporter\n  version: 0.18.0\n  image: registry-1.docker.io/bitnamisecure/memcached-exporter:latest\n\
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/memcached:8.8.8
-  inglp.bitnami-secure-mirror/source-digest: sha256:240409d01438f715672332acebeeec0a8f66432fef8a39c65c78de9d242b8c93
-  inglp.bitnami-secure-mirror/upstream-version: 8.8.8
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/memcached:8.8.9
+  inglp.bitnami-secure-mirror/source-digest: sha256:d40fda69197b1c3511c53f5e00e94d3bbe5f55cc08f1e48546d5fb0839a142f3
+  inglp.bitnami-secure-mirror/upstream-version: 8.8.9
 apiVersion: v2
-appVersion: 1.6.45
+appVersion: 1.6.46
 dependencies:
 - name: common
   repository: https://inglp.github.io/bitnami-secure-charts
@@ -30,4 +30,4 @@ maintainers:
 name: memcached
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/memcached
-version: 8.8.8-inglp.r1
+version: 8.8.9-inglp.r0
