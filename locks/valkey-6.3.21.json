@@ -1,6 +1,6 @@
 {
   "chart": "valkey",
-  "content_fingerprint": "sha256:179b9d37c79768a25392737d1a37ed84c893884e06ccf9e6fba0dd9cc2c77089",
+  "content_fingerprint": "sha256:8deb986cdf1a49e8fec79f8e0bab3446401f322f8a6855253e26145e6e6a3372",
   "dependencies": [
     {
       "name": "common",
@@ -59,21 +59,21 @@
       "target_tag": "9.1.4-photon-5-r2"
     },
     {
-      "app_version": "9.1.4",
-      "image_revision": "1",
+      "app_version": "9.2.1",
+      "image_revision": "0",
       "name": "valkey-sentinel",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:ca3aea1bdc1bd1ef730c0dc0c5ba6c76d2d820644e36aaa858c66cf95a0332a3",
+      "source_digest": "sha256:839a53409712100b5600bab6a126bb09f455801e4205eafe5f825959444e84ee",
       "source_image": "registry-1.docker.io/bitnamisecure/valkey-sentinel:latest",
-      "target_digest": "sha256:ca3aea1bdc1bd1ef730c0dc0c5ba6c76d2d820644e36aaa858c66cf95a0332a3",
+      "target_digest": "sha256:839a53409712100b5600bab6a126bb09f455801e4205eafe5f825959444e84ee",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-valkey-sentinel",
-      "target_tag": "9.1.4-photon-5-r1"
+      "target_tag": "9.2.1-photon-5-r0"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:1a885bc938f63fefae94c1a91fd3d242ae295c1886770c7f773424f096fa1521",
   "upstream_version": "6.3.21",
-  "version": "6.3.21-inglp.r0"
+  "version": "6.3.21-inglp.r1"
 }

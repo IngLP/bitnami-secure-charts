@@ -355,8 +355,8 @@ sentinel:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-valkey-sentinel
-    tag: 9.1.4-photon-5-r1
-    digest: sha256:ca3aea1bdc1bd1ef730c0dc0c5ba6c76d2d820644e36aaa858c66cf95a0332a3
+    tag: 9.2.1-photon-5-r0
+    digest: sha256:839a53409712100b5600bab6a126bb09f455801e4205eafe5f825959444e84ee
     pullPolicy: IfNotPresent
     pullSecrets: []
     debug: false
