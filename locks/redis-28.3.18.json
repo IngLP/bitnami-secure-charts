@@ -1,0 +1,79 @@
+{
+  "chart": "redis",
+  "content_fingerprint": "sha256:6edef3142e1a392d2684c36303251712cee0275a41d65ea722ee49bd5301f95e",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "1.37.3",
+      "image_revision": "1",
+      "name": "kubectl",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07",
+      "source_image": "registry-1.docker.io/bitnamisecure/kubectl:latest",
+      "target_digest": "sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-kubectl",
+      "target_tag": "1.37.3-photon-5-r1"
+    },
+    {
+      "app_version": "5",
+      "image_revision": "112",
+      "name": "os-shell",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
+      "target_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-os-shell",
+      "target_tag": "5-photon-5-r112"
+    },
+    {
+      "app_version": "8.10.4",
+      "image_revision": "0",
+      "name": "redis",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058",
+      "source_image": "registry-1.docker.io/bitnamisecure/redis:latest",
+      "target_digest": "sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-redis",
+      "target_tag": "8.10.4-photon-5-r0"
+    },
+    {
+      "app_version": "1.99.0",
+      "image_revision": "1",
+      "name": "redis-exporter",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:2c5661444346ad94ee7224414aca3caa211ac7ac394f0def576fc0806a5d3c58",
+      "source_image": "registry-1.docker.io/bitnamisecure/redis-exporter:latest",
+      "target_digest": "sha256:2c5661444346ad94ee7224414aca3caa211ac7ac394f0def576fc0806a5d3c58",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-redis-exporter",
+      "target_tag": "1.99.0-photon-5-r1"
+    },
+    {
+      "app_version": "8.10.4",
+      "image_revision": "0",
+      "name": "redis-sentinel",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:1c6de70c8a1d081d868309d8b6b936ae27f30639b43bfbffceb4f38b48cb29bf",
+      "source_image": "registry-1.docker.io/bitnamisecure/redis-sentinel:latest",
+      "target_digest": "sha256:1c6de70c8a1d081d868309d8b6b936ae27f30639b43bfbffceb4f38b48cb29bf",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-redis-sentinel",
+      "target_tag": "8.10.4-photon-5-r0"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:51e02a8225b0cf2cfacb00eb9d0a08f1e72b3ffe294c9de20fb080f7e55d6083",
+  "upstream_version": "28.3.18",
+  "version": "28.3.18-inglp.r0"
+}

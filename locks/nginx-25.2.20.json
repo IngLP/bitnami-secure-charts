@@ -1,6 +1,6 @@
 {
   "chart": "nginx",
-  "content_fingerprint": "sha256:e25d6c077dd82792fbb156293ae00952c3d1c4813d4af965f7852e324a32965b",
+  "content_fingerprint": "sha256:d6a2633cd8a37530152c7c823eca4e7e36433aceae321940419e31c6d3217555",
   "dependencies": [
     {
       "name": "common",
@@ -35,21 +35,21 @@
       "target_tag": "1.31.10-photon-5-r1"
     },
     {
-      "app_version": "1.5.3",
-      "image_revision": "18",
+      "app_version": "1.5.4",
+      "image_revision": "0",
       "name": "nginx-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:3b605cf44b432151402bde0cf563bf11110b9f179f0c0ebfe9999bbc55a95153",
+      "source_digest": "sha256:ea8fe459fbb1c72631e99daab4b494fa0e60d3bbf754ee75d79ff5a284fb037b",
       "source_image": "registry-1.docker.io/bitnamisecure/nginx-exporter:latest",
-      "target_digest": "sha256:3b605cf44b432151402bde0cf563bf11110b9f179f0c0ebfe9999bbc55a95153",
+      "target_digest": "sha256:ea8fe459fbb1c72631e99daab4b494fa0e60d3bbf754ee75d79ff5a284fb037b",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-nginx-exporter",
-      "target_tag": "1.5.3-photon-5-r18"
+      "target_tag": "1.5.4-photon-5-r0"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:2137ea71246aa3dcde8f8d0e48375637c77fa91701ccea1d3da951b0907e5362",
   "upstream_version": "25.2.20",
-  "version": "25.2.20-inglp.r0"
+  "version": "25.2.20-inglp.r1"
 }

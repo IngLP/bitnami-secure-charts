@@ -268,8 +268,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-nginx-exporter
-    tag: 1.5.3-photon-5-r18
-    digest: sha256:3b605cf44b432151402bde0cf563bf11110b9f179f0c0ebfe9999bbc55a95153
+    tag: 1.5.4-photon-5-r0
+    digest: sha256:ea8fe459fbb1c72631e99daab4b494fa0e60d3bbf754ee75d79ff5a284fb037b
     pullPolicy: IfNotPresent
     pullSecrets: []
   port: ''

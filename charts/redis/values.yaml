@@ -34,8 +34,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-redis
-  tag: 8.10.3-photon-5-r3
-  digest: sha256:4a21b8e5da36576f6248c919b54cca4ed4eb562f0c41de39eaacc4990ab968b4
+  tag: 8.10.4-photon-5-r0
+  digest: sha256:13874a0f153d1c0b36e9ddd14dfdb4d9828cf5d0d9d62fc7c3ba659928dc3058
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
@@ -368,8 +368,8 @@ sentinel:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-redis-sentinel
-    tag: 8.10.3-photon-5-r3
-    digest: sha256:4471c5162bae0543119a5d960272abe42c9b5a4fe6e7aba9cca49ffcb77130e8
+    tag: 8.10.4-photon-5-r0
+    digest: sha256:1c6de70c8a1d081d868309d8b6b936ae27f30639b43bfbffceb4f38b48cb29bf
     pullPolicy: IfNotPresent
     pullSecrets: []
     debug: false

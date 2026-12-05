@@ -33,8 +33,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-valkey
-  tag: 9.1.4-photon-5-r2
-  digest: sha256:b43e0d0df536e8e14b89ede7623dc29a1f8f17fc288158acb69689fba0baf50e
+  tag: 9.2.1-photon-5-r0
+  digest: sha256:46cb2829ec1ea405424367e3dde952b31d31a39430c068faff0fd3fb81809d6e
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
