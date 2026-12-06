@@ -25,8 +25,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-nginx
-  tag: 1.31.10-photon-5-r1
-  digest: sha256:21f1487a4a7839f932fee97f004555926402653557ffeda6947fb8bc8440f32f
+  tag: 1.31.10-photon-5-r2
+  digest: sha256:f57714bbedd0761f22434da1d084b3e1b701bed2b7cd3784be6bd8fc0c2f36f6
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
@@ -153,8 +153,8 @@ cloneStaticSiteFromGit:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-git
-    tag: 2.56.1-photon-5-r2
-    digest: sha256:ff0daa0e9a03ec3b5e2fc89b9f677a804a5221436f2ff47cd6a42df9e3be7a78
+    tag: 2.56.1-photon-5-r3
+    digest: sha256:cdac3446300900e1caa3ab137409a43237070f37742cf0c28d3ad18146b2bb81
     pullPolicy: IfNotPresent
     pullSecrets: []
   repository: ''

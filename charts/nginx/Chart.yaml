@@ -2,12 +2,12 @@ annotations:
   fips: 'true'
   images: "- name: git\n  version: 2.56.1\n  image: registry-1.docker.io/bitnamisecure/git:latest\n\
     - name: nginx\n  version: 1.31.10\n  image: registry-1.docker.io/bitnamisecure/nginx:latest\n\
-    - name: nginx-exporter\n  version: 1.5.3\n  image: registry-1.docker.io/bitnamisecure/nginx-exporter:latest\n"
+    - name: nginx-exporter\n  version: 1.5.4\n  image: registry-1.docker.io/bitnamisecure/nginx-exporter:latest\n"
   licenses: Apache-2.0
   tanzuCategory: clusterUtility
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/nginx:25.2.20
-  inglp.bitnami-secure-mirror/source-digest: sha256:2137ea71246aa3dcde8f8d0e48375637c77fa91701ccea1d3da951b0907e5362
-  inglp.bitnami-secure-mirror/upstream-version: 25.2.20
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/nginx:25.2.21
+  inglp.bitnami-secure-mirror/source-digest: sha256:d81931771c903d292baaa701d1e10183de6a975eaab28310542c450f9b935ae8
+  inglp.bitnami-secure-mirror/upstream-version: 25.2.21
 apiVersion: v2
 appVersion: 1.31.10
 dependencies:
@@ -33,4 +33,4 @@ maintainers:
 name: nginx
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/nginx
-version: 25.2.20-inglp.r1
+version: 25.2.21-inglp.r0

@@ -43,8 +43,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-postgresql
-  tag: 18.7.0-photon-5-r9
-  digest: sha256:c5c2e2bddd4547517ad9c67eea9ac60066b259b56402ba40d162182ab552b442
+  tag: 18.7.0-photon-5-r10
+  digest: sha256:48d22550efe0811ebb3148d60d42faa2735a6d8db5caa2949620d71d9abc6e90
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
@@ -536,8 +536,8 @@ volumePermissions:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-os-shell
-    tag: 5-photon-5-r112
-    digest: sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3
+    tag: 5-photon-5-r113
+    digest: sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656
     pullPolicy: IfNotPresent
     pullSecrets: []
   resourcesPreset: nano
@@ -568,8 +568,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-postgres-exporter
-    tag: 0.21.1-photon-5-r1
-    digest: sha256:cc7ff3cd6debb844cb3043dbd28307ad0ba4b4399793f4b17b67dfa8e27b0681
+    tag: 0.21.1-photon-5-r2
+    digest: sha256:c876318e38cd4f4539a2153013db6804d3cc8f4f6e2a7808ee889eaf02cef6cb
     pullPolicy: IfNotPresent
     pullSecrets: []
   collectors: {}

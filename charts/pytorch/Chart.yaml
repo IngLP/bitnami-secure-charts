@@ -5,9 +5,9 @@ annotations:
     - name: pytorch\n  version: 2.15.0\n  image: registry-1.docker.io/bitnamisecure/pytorch:latest\n"
   licenses: Apache-2.0
   tanzuCategory: application
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/pytorch:5.10.12
-  inglp.bitnami-secure-mirror/source-digest: sha256:7c2a7f7f55e33600c5979741b91edd5138c9d2d4ec58639a0ed24a9147f39a0e
-  inglp.bitnami-secure-mirror/upstream-version: 5.10.12
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/pytorch:5.10.13
+  inglp.bitnami-secure-mirror/source-digest: sha256:72e540ea5c5267ab3988a192c3d6fa645423c2ea0de91c629f03276882dd96df
+  inglp.bitnami-secure-mirror/upstream-version: 5.10.13
 apiVersion: v2
 appVersion: 2.15.0
 dependencies:
@@ -32,4 +32,4 @@ maintainers:
 name: pytorch
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/pytorch
-version: 5.10.12-inglp.r0
+version: 5.10.13-inglp.r0

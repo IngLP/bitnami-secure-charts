@@ -9,9 +9,9 @@ annotations:
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mongodb:20.0.24
-  inglp.bitnami-secure-mirror/source-digest: sha256:7b48651a16d69b74fdd262581b247b7f49f6687d4823cc922bd312f91fcf0045
-  inglp.bitnami-secure-mirror/upstream-version: 20.0.24
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mongodb:20.0.25
+  inglp.bitnami-secure-mirror/source-digest: sha256:884a39db8f014eb6923f5322a96edc5db5790bc703dd5225c10613cc54647017
+  inglp.bitnami-secure-mirror/upstream-version: 20.0.25
 apiVersion: v2
 appVersion: 9.0.8
 dependencies:
@@ -38,4 +38,4 @@ maintainers:
 name: mongodb
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/mongodb
-version: 20.0.24-inglp.r0
+version: 20.0.25-inglp.r0

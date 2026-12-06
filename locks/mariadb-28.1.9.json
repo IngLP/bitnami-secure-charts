@@ -1,6 +1,6 @@
 {
   "chart": "mariadb",
-  "content_fingerprint": "sha256:7b9fc620e31e4bce107b1b41fa0e53fa1d02db3bfe49f094ab951d9f8f0a92b9",
+  "content_fingerprint": "sha256:2f29cdba85566247378d673c84eb882853d2df0defd91a86cd0415ade917e6b2",
   "dependencies": [
     {
       "name": "common",
@@ -12,44 +12,44 @@
   "images": [
     {
       "app_version": "13.1.2",
-      "image_revision": "1",
+      "image_revision": "2",
       "name": "mariadb",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:fc2433a4a070678e0806ccde650a03a481375fc82c57c13bb6da4b5dbc789f59",
+      "source_digest": "sha256:b2520e465e76d7969c9c8482fa43bfc393fc517f118729dc8d8f73cdec5e4213",
       "source_image": "registry-1.docker.io/bitnamisecure/mariadb:latest",
-      "target_digest": "sha256:fc2433a4a070678e0806ccde650a03a481375fc82c57c13bb6da4b5dbc789f59",
+      "target_digest": "sha256:b2520e465e76d7969c9c8482fa43bfc393fc517f118729dc8d8f73cdec5e4213",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mariadb",
-      "target_tag": "13.1.2-photon-5-r1"
+      "target_tag": "13.1.2-photon-5-r2"
     },
     {
       "app_version": "0.21.0",
-      "image_revision": "6",
+      "image_revision": "7",
       "name": "mysqld-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:4a97dd36e259ce60f5f81c05a11463e1bf1b8617968fef2ad4bb339d0fa45ec0",
+      "source_digest": "sha256:245ea1caa14b3ae0c02c2433c48f6df5cb08890d0f8d8fb79acd255485fef7e6",
       "source_image": "registry-1.docker.io/bitnamisecure/mysqld-exporter:latest",
-      "target_digest": "sha256:4a97dd36e259ce60f5f81c05a11463e1bf1b8617968fef2ad4bb339d0fa45ec0",
+      "target_digest": "sha256:245ea1caa14b3ae0c02c2433c48f6df5cb08890d0f8d8fb79acd255485fef7e6",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mysqld-exporter",
-      "target_tag": "0.21.0-photon-5-r6"
+      "target_tag": "0.21.0-photon-5-r7"
     },
     {
       "app_version": "5",
-      "image_revision": "112",
+      "image_revision": "113",
       "name": "os-shell",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "source_digest": "sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656",
       "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
-      "target_digest": "sha256:d7ecf27160dfea12b3be7382af727a51c03f2224d31bf8a91fd42dc6ead791a3",
+      "target_digest": "sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-os-shell",
-      "target_tag": "5-photon-5-r112"
+      "target_tag": "5-photon-5-r113"
     }
   ],
-  "mirror_revision": 1,
+  "mirror_revision": 2,
   "published": true,
   "source_digest": "sha256:2cacb9799e0b2cc74124301cc9a1e5627ba591767211d3861920c448474d7ada",
   "upstream_version": "28.1.9",
-  "version": "28.1.9-inglp.r1"
+  "version": "28.1.9-inglp.r2"
 }

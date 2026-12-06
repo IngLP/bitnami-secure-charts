@@ -1,0 +1,55 @@
+{
+  "chart": "memcached",
+  "content_fingerprint": "sha256:b559849e530cb723292f1eb2c70b9e6bd2a62ae53fac0310900d90ee6971de30",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "1.6.46",
+      "image_revision": "1",
+      "name": "memcached",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:374351ac025680f147dabffb41f6190318ba0764572fc79628a611aeb8e62b9f",
+      "source_image": "registry-1.docker.io/bitnamisecure/memcached:latest",
+      "target_digest": "sha256:374351ac025680f147dabffb41f6190318ba0764572fc79628a611aeb8e62b9f",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-memcached",
+      "target_tag": "1.6.46-photon-5-r1"
+    },
+    {
+      "app_version": "0.18.0",
+      "image_revision": "2",
+      "name": "memcached-exporter",
+      "os_flavour": "linux",
+      "source_digest": "sha256:25eb501bde5ce538f5613bdd22d99448aee936396aafcba40d341031292d3751",
+      "source_image": "registry-1.docker.io/bitnamisecure/memcached-exporter:latest",
+      "target_digest": "sha256:25eb501bde5ce538f5613bdd22d99448aee936396aafcba40d341031292d3751",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-memcached-exporter",
+      "target_tag": "0.18.0-linux-r2"
+    },
+    {
+      "app_version": "5",
+      "image_revision": "113",
+      "name": "os-shell",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656",
+      "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
+      "target_digest": "sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-os-shell",
+      "target_tag": "5-photon-5-r113"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:0c4c998696f91c6b0388cdb1ab920339cb7bf15443f9eec4453a29d96a5d6848",
+  "upstream_version": "8.8.10",
+  "version": "8.8.10-inglp.r0"
+}

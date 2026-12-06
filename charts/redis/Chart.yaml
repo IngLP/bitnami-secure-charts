@@ -7,9 +7,9 @@ annotations:
     - name: redis-sentinel\n  version: 8.10.4\n  image: registry-1.docker.io/bitnamisecure/redis-sentinel:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/redis:28.3.18
-  inglp.bitnami-secure-mirror/source-digest: sha256:51e02a8225b0cf2cfacb00eb9d0a08f1e72b3ffe294c9de20fb080f7e55d6083
-  inglp.bitnami-secure-mirror/upstream-version: 28.3.18
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/redis:28.3.19
+  inglp.bitnami-secure-mirror/source-digest: sha256:fe48401ce4b0c6a0dc663a39c0c5627fbe1c24db0d4cdce1f4d82806d92101d4
+  inglp.bitnami-secure-mirror/upstream-version: 28.3.19
 apiVersion: v2
 appVersion: 8.10.4
 dependencies:
@@ -33,4 +33,4 @@ maintainers:
 name: redis
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/redis
-version: 28.3.18-inglp.r0
+version: 28.3.19-inglp.r0

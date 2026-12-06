@@ -7,9 +7,9 @@ annotations:
     - name: valkey-sentinel\n  version: 9.2.1\n  image: registry-1.docker.io/bitnamisecure/valkey-sentinel:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/valkey:7.0.0
-  inglp.bitnami-secure-mirror/source-digest: sha256:ae9e0913235db697b57fd2b79ba17ba3a6352bf31a2548e78bff2dac06d1ae42
-  inglp.bitnami-secure-mirror/upstream-version: 7.0.0
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/valkey:7.0.1
+  inglp.bitnami-secure-mirror/source-digest: sha256:205c6b99a3728d3f30788a2ad5960203eca6fff336dc5ff716ba3cd5b8955cd8
+  inglp.bitnami-secure-mirror/upstream-version: 7.0.1
 apiVersion: v2
 appVersion: 9.2.1
 dependencies:
@@ -33,4 +33,4 @@ maintainers:
 name: valkey
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/valkey
-version: 7.0.0-inglp.r0
+version: 7.0.1-inglp.r0
