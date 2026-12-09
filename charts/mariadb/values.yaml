@@ -580,8 +580,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-mysqld-exporter
-    tag: 0.21.0-photon-5-r7
-    digest: sha256:245ea1caa14b3ae0c02c2433c48f6df5cb08890d0f8d8fb79acd255485fef7e6
+    tag: 0.21.0-photon-5-r8
+    digest: sha256:5ed32a15029efabcb865b5dd0ff9c592db28fc6769ce27c4a716f05841aa3d96
     pullPolicy: IfNotPresent
     pullSecrets: []
   annotations:

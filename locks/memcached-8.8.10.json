@@ -1,6 +1,6 @@
 {
   "chart": "memcached",
-  "content_fingerprint": "sha256:b559849e530cb723292f1eb2c70b9e6bd2a62ae53fac0310900d90ee6971de30",
+  "content_fingerprint": "sha256:941e6d7f09d11785399a43ae476404f21cd94e8ec1a199d1ca1484cc52a13644",
   "dependencies": [
     {
       "name": "common",
@@ -24,15 +24,15 @@
     },
     {
       "app_version": "0.18.0",
-      "image_revision": "2",
+      "image_revision": "3",
       "name": "memcached-exporter",
       "os_flavour": "linux",
-      "source_digest": "sha256:25eb501bde5ce538f5613bdd22d99448aee936396aafcba40d341031292d3751",
+      "source_digest": "sha256:078fc328e764b7439651aa350ba1e1292701420900b954826af2403926ece3c2",
       "source_image": "registry-1.docker.io/bitnamisecure/memcached-exporter:latest",
-      "target_digest": "sha256:25eb501bde5ce538f5613bdd22d99448aee936396aafcba40d341031292d3751",
+      "target_digest": "sha256:078fc328e764b7439651aa350ba1e1292701420900b954826af2403926ece3c2",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-memcached-exporter",
-      "target_tag": "0.18.0-linux-r2"
+      "target_tag": "0.18.0-linux-r3"
     },
     {
       "app_version": "5",
@@ -47,9 +47,9 @@
       "target_tag": "5-photon-5-r113"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:0c4c998696f91c6b0388cdb1ab920339cb7bf15443f9eec4453a29d96a5d6848",
   "upstream_version": "8.8.10",
-  "version": "8.8.10-inglp.r0"
+  "version": "8.8.10-inglp.r1"
 }

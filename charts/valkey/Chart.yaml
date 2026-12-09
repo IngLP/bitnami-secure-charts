@@ -1,17 +1,17 @@
 annotations:
   fips: 'true'
-  images: "- name: kubectl\n  version: 1.37.3\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
+  images: "- name: kubectl\n  version: 1.37.4\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n\
     - name: redis-exporter\n  version: 1.99.0\n  image: registry-1.docker.io/bitnamisecure/redis-exporter:latest\n\
-    - name: valkey\n  version: 9.2.1\n  image: registry-1.docker.io/bitnamisecure/valkey:latest\n\
-    - name: valkey-sentinel\n  version: 9.2.1\n  image: registry-1.docker.io/bitnamisecure/valkey-sentinel:latest\n"
+    - name: valkey\n  version: 9.2.2\n  image: registry-1.docker.io/bitnamisecure/valkey:latest\n\
+    - name: valkey-sentinel\n  version: 9.2.2\n  image: registry-1.docker.io/bitnamisecure/valkey-sentinel:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/valkey:7.0.1
-  inglp.bitnami-secure-mirror/source-digest: sha256:205c6b99a3728d3f30788a2ad5960203eca6fff336dc5ff716ba3cd5b8955cd8
-  inglp.bitnami-secure-mirror/upstream-version: 7.0.1
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/valkey:7.0.2
+  inglp.bitnami-secure-mirror/source-digest: sha256:c992bbff43c386ff14610aa1127df7e247a1125c13d72dfb0e9156af17573478
+  inglp.bitnami-secure-mirror/upstream-version: 7.0.2
 apiVersion: v2
-appVersion: 9.2.1
+appVersion: 9.2.2
 dependencies:
 - name: common
   repository: https://inglp.github.io/bitnami-secure-charts
@@ -33,4 +33,4 @@ maintainers:
 name: valkey
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/valkey
-version: 7.0.1-inglp.r0
+version: 7.0.2-inglp.r0

@@ -1,19 +1,19 @@
 annotations:
   fips: 'true'
   images: "- name: kube-rbac-proxy\n  version: 0.23.1\n  image: registry-1.docker.io/bitnamisecure/kube-rbac-proxy:latest\n\
-    - name: kubectl\n  version: 1.37.3\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
+    - name: kubectl\n  version: 1.37.4\n  image: registry-1.docker.io/bitnamisecure/kubectl:latest\n\
     - name: mcp-mongodb\n  version: 3.4.0\n  image: registry-1.docker.io/bitnamisecure/mcp-mongodb:latest\n\
-    - name: mongodb\n  version: 9.0.8\n  image: registry-1.docker.io/bitnamisecure/mongodb:latest\n\
+    - name: mongodb\n  version: 9.0.9\n  image: registry-1.docker.io/bitnamisecure/mongodb:latest\n\
     - name: mongodb-exporter\n  version: 0.55.0\n  image: registry-1.docker.io/bitnamisecure/mongodb-exporter:latest\n\
     - name: nginx\n  version: 1.31.10\n  image: registry-1.docker.io/bitnamisecure/nginx:latest\n\
     - name: os-shell\n  version: \"5\"\n  image: registry-1.docker.io/bitnamisecure/os-shell:latest\n"
   licenses: Apache-2.0
   tanzuCategory: service
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mongodb:20.0.25
-  inglp.bitnami-secure-mirror/source-digest: sha256:884a39db8f014eb6923f5322a96edc5db5790bc703dd5225c10613cc54647017
-  inglp.bitnami-secure-mirror/upstream-version: 20.0.25
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/mongodb:20.0.26
+  inglp.bitnami-secure-mirror/source-digest: sha256:d07b811812124567df68800b11468ba0425fcec68b64fe45b4604f4ea206ab2d
+  inglp.bitnami-secure-mirror/upstream-version: 20.0.26
 apiVersion: v2
-appVersion: 9.0.8
+appVersion: 9.0.9
 dependencies:
 - name: common
   repository: https://inglp.github.io/bitnami-secure-charts
@@ -38,4 +38,4 @@ maintainers:
 name: mongodb
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/mongodb
-version: 20.0.25-inglp.r0
+version: 20.0.26-inglp.r0

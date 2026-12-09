@@ -1,0 +1,31 @@
+{
+  "chart": "haproxy",
+  "content_fingerprint": "sha256:d88f625258d9104f59eb5ad264f0216c035a1fa952e27729304ddd330b57146a",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "3.4.9",
+      "image_revision": "5",
+      "name": "haproxy",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:4d1083faf62612764945734846e42ee06c29ce4af5501d08bac719e89ded3a14",
+      "source_image": "registry-1.docker.io/bitnamisecure/haproxy:latest",
+      "target_digest": "sha256:4d1083faf62612764945734846e42ee06c29ce4af5501d08bac719e89ded3a14",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-haproxy",
+      "target_tag": "3.4.9-photon-5-r5"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:e8459ae971b801a931fc9262249fc181e8daecca1c7d1f16dedc96264757f118",
+  "upstream_version": "4.2.28",
+  "version": "4.2.28-inglp.r0"
+}

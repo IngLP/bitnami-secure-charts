@@ -219,8 +219,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-memcached-exporter
-    tag: 0.18.0-linux-r2
-    digest: sha256:25eb501bde5ce538f5613bdd22d99448aee936396aafcba40d341031292d3751
+    tag: 0.18.0-linux-r3
+    digest: sha256:078fc328e764b7439651aa350ba1e1292701420900b954826af2403926ece3c2
     pullPolicy: IfNotPresent
     pullSecrets: []
   containerPorts:

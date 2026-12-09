@@ -568,8 +568,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-postgres-exporter
-    tag: 0.21.1-photon-5-r2
-    digest: sha256:c876318e38cd4f4539a2153013db6804d3cc8f4f6e2a7808ee889eaf02cef6cb
+    tag: 0.21.1-photon-5-r3
+    digest: sha256:5c8a8d1d70291225b690aa2d0fd9278378a41a8f729edc1466608a79a185bbd5
     pullPolicy: IfNotPresent
     pullSecrets: []
   collectors: {}

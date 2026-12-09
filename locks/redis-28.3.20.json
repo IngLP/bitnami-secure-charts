@@ -1,6 +1,6 @@
 {
   "chart": "redis",
-  "content_fingerprint": "sha256:896688314de8a7b7eb737c50a6f531c6795ac021ffeebd322eb42b53b43cc7a9",
+  "content_fingerprint": "sha256:1ec386baddbec6ddfcf4077ab9ae0417411d23e25e9abf130b8a7032c6cbe8fd",
   "dependencies": [
     {
       "name": "common",
@@ -11,16 +11,16 @@
   ],
   "images": [
     {
-      "app_version": "1.37.3",
-      "image_revision": "2",
+      "app_version": "1.37.4",
+      "image_revision": "0",
       "name": "kubectl",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:dcd171e373cc4d94003388f7f63aa95a67ec17aef68cdb65f122ee324d72da3f",
+      "source_digest": "sha256:0f8dfc72d1fd8731347148ad1cb821c5053af1defea41d1500b37e5af9d61316",
       "source_image": "registry-1.docker.io/bitnamisecure/kubectl:latest",
-      "target_digest": "sha256:dcd171e373cc4d94003388f7f63aa95a67ec17aef68cdb65f122ee324d72da3f",
+      "target_digest": "sha256:0f8dfc72d1fd8731347148ad1cb821c5053af1defea41d1500b37e5af9d61316",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-kubectl",
-      "target_tag": "1.37.3-photon-5-r2"
+      "target_tag": "1.37.4-photon-5-r0"
     },
     {
       "app_version": "5",
@@ -48,15 +48,15 @@
     },
     {
       "app_version": "1.99.0",
-      "image_revision": "2",
+      "image_revision": "3",
       "name": "redis-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:3e422f6f6c9abf59fe334a15f6e336b38ad4381a03b7044ceddc7b55c37da263",
+      "source_digest": "sha256:42cf1859ce10ab792351cbfcced1c5baf3c56d254d6745aa4443a1cae9c4e7c5",
       "source_image": "registry-1.docker.io/bitnamisecure/redis-exporter:latest",
-      "target_digest": "sha256:3e422f6f6c9abf59fe334a15f6e336b38ad4381a03b7044ceddc7b55c37da263",
+      "target_digest": "sha256:42cf1859ce10ab792351cbfcced1c5baf3c56d254d6745aa4443a1cae9c4e7c5",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-redis-exporter",
-      "target_tag": "1.99.0-photon-5-r2"
+      "target_tag": "1.99.0-photon-5-r3"
     },
     {
       "app_version": "8.10.5",
@@ -71,9 +71,9 @@
       "target_tag": "8.10.5-photon-5-r0"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:fb9ba32b273232b48c58f027782d75d224e9616587aff311ffcc5c9e56541a2a",
   "upstream_version": "28.3.20",
-  "version": "28.3.20-inglp.r0"
+  "version": "28.3.20-inglp.r1"
 }

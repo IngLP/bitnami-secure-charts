@@ -1,0 +1,67 @@
+{
+  "chart": "wordpress",
+  "content_fingerprint": "sha256:59f61c846d7768bad5577f9c3afad82a5aa475e68e009f3f876c4228e3afd105",
+  "dependencies": [
+    {
+      "name": "memcached",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "8.8.9",
+      "version": "8.8.9-inglp.r2"
+    },
+    {
+      "name": "mariadb",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "28.1.9",
+      "version": "28.1.9-inglp.r3"
+    },
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "1.1.3",
+      "image_revision": "5",
+      "name": "apache-exporter",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:7fae7c722c693c21b1a46481c967220855cb4621762a7e2f884a1f70ea02ff9a",
+      "source_image": "registry-1.docker.io/bitnamisecure/apache-exporter:latest",
+      "target_digest": "sha256:7fae7c722c693c21b1a46481c967220855cb4621762a7e2f884a1f70ea02ff9a",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-apache-exporter",
+      "target_tag": "1.1.3-photon-5-r5"
+    },
+    {
+      "app_version": "5",
+      "image_revision": "113",
+      "name": "os-shell",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656",
+      "source_image": "registry-1.docker.io/bitnamisecure/os-shell:latest",
+      "target_digest": "sha256:06d03726fd6f51b9dfa55ff595d239070285a78e3ab3d56744d06f09d81a8656",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-os-shell",
+      "target_tag": "5-photon-5-r113"
+    },
+    {
+      "app_version": "7.2.0",
+      "image_revision": "0",
+      "name": "wordpress",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:726eb71b4bbe9bd5ab6eadb71af98febaa6408ca7f4b7c9f1a0989147c548472",
+      "source_image": "registry-1.docker.io/bitnamisecure/wordpress:latest",
+      "target_digest": "sha256:726eb71b4bbe9bd5ab6eadb71af98febaa6408ca7f4b7c9f1a0989147c548472",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-wordpress",
+      "target_tag": "7.2.0-photon-5-r0"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:eb2319ff1fca7f1e94a0affc78f6a74fc782a18a1c83431ec3ded6b6eaaeffb4",
+  "upstream_version": "34.2.16",
+  "version": "34.2.16-inglp.r0"
+}

@@ -1,6 +1,6 @@
 {
   "chart": "mariadb",
-  "content_fingerprint": "sha256:86531aed2472e95aa3dc0eed35f501172c14eba5f39f92ce17569dcca305ea94",
+  "content_fingerprint": "sha256:75ad6b0a55f4c2417f7ac7280edc873f2485ea2ea0233113c885fd39bc65921b",
   "dependencies": [
     {
       "name": "common",
@@ -24,15 +24,15 @@
     },
     {
       "app_version": "0.21.0",
-      "image_revision": "7",
+      "image_revision": "8",
       "name": "mysqld-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:245ea1caa14b3ae0c02c2433c48f6df5cb08890d0f8d8fb79acd255485fef7e6",
+      "source_digest": "sha256:5ed32a15029efabcb865b5dd0ff9c592db28fc6769ce27c4a716f05841aa3d96",
       "source_image": "registry-1.docker.io/bitnamisecure/mysqld-exporter:latest",
-      "target_digest": "sha256:245ea1caa14b3ae0c02c2433c48f6df5cb08890d0f8d8fb79acd255485fef7e6",
+      "target_digest": "sha256:5ed32a15029efabcb865b5dd0ff9c592db28fc6769ce27c4a716f05841aa3d96",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mysqld-exporter",
-      "target_tag": "0.21.0-photon-5-r7"
+      "target_tag": "0.21.0-photon-5-r8"
     },
     {
       "app_version": "5",
@@ -47,9 +47,9 @@
       "target_tag": "5-photon-5-r113"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:1bed5fa6a74215e58020487117e1406f76a746e28e26d834f233e925732eb5d7",
   "upstream_version": "28.1.11",
-  "version": "28.1.11-inglp.r0"
+  "version": "28.1.11-inglp.r1"
 }

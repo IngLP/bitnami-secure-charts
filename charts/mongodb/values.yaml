@@ -32,8 +32,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-mongodb
-  tag: 9.0.8-photon-5-r3
-  digest: sha256:2d2b4fce3890ea130178326bd8c1229e841e475362678196d6819f684e3a362b
+  tag: 9.0.9-photon-5-r0
+  digest: sha256:18adc906ebdb94cee26c1043b9970d5abb139efb4f424228dc28a998d565d9f2
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
@@ -215,8 +215,8 @@ externalAccess:
     image:
       registry: docker.io
       repository: inglp/bitnami-secure-kubectl
-      tag: 1.37.3-photon-5-r2
-      digest: sha256:dcd171e373cc4d94003388f7f63aa95a67ec17aef68cdb65f122ee324d72da3f
+      tag: 1.37.4-photon-5-r0
+      digest: sha256:0f8dfc72d1fd8731347148ad1cb821c5053af1defea41d1500b37e5af9d61316
       pullPolicy: IfNotPresent
       pullSecrets: []
     resourcesPreset: nano
@@ -650,8 +650,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-mongodb-exporter
-    tag: 0.55.0-photon-5-r2
-    digest: sha256:5e68338568e41704b9d945b23296b7e27511839d44f2209891b86afc6ad54f34
+    tag: 0.55.0-photon-5-r3
+    digest: sha256:80cb194ddf324420dcb00ac73a8ad2f813fca54abfb6e39b30c05680877703b3
     pullPolicy: IfNotPresent
     pullSecrets: []
   username: ''
@@ -915,8 +915,8 @@ mcp:
     image:
       registry: docker.io
       repository: inglp/bitnami-secure-kube-rbac-proxy
-      tag: 0.23.1-linux-r1
-      digest: sha256:0e8b7e04f1bffa82895bb43092caed38788ded5bfd84bc81125aa23a3d617196
+      tag: 0.23.1-linux-r2
+      digest: sha256:4c7dd64014948d1c739af7d09717c006403b9ead1d00f7d8b162a5fbec76e4ef
       pullPolicy: IfNotPresent
       pullSecrets: []
     extraArgs: []

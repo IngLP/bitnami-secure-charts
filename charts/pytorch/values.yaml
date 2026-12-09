@@ -24,8 +24,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-pytorch
-  tag: 2.15.0-photon-5-r3
-  digest: sha256:58ea7652bdda792a6296855928533803498ed5fbb23cf104f4a83918b6e4f649
+  tag: 2.15.0-photon-5-r4
+  digest: sha256:9eb656851fd1ddc575d8ece31965ce97b4c21508429cdfd6802d0ccbf96a5a9e
   pullPolicy: IfNotPresent
   pullSecrets: []
 worldSize: 1
@@ -158,8 +158,8 @@ networkPolicy:
 git:
   registry: docker.io
   repository: inglp/bitnami-secure-git
-  tag: 2.56.1-photon-5-r3
-  digest: sha256:cdac3446300900e1caa3ab137409a43237070f37742cf0c28d3ad18146b2bb81
+  tag: 2.56.1-photon-5-r4
+  digest: sha256:2b1362dc07d060a51f514f8603d79fd7c92dae173b89df6823277e0075bc92d2
   pullPolicy: IfNotPresent
   pullSecrets: []
   resourcesPreset: nano

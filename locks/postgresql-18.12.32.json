@@ -1,6 +1,6 @@
 {
   "chart": "postgresql",
-  "content_fingerprint": "sha256:68e109d1b21281b70cc4e4bd37eda9ada89ff817c3d4ce9b5edee6147a3715ad",
+  "content_fingerprint": "sha256:9bc2f0dd30d4308273e5bd3ab6385fbd13a486875fa81fd4be6c1a90263c2ed2",
   "dependencies": [
     {
       "name": "common",
@@ -24,15 +24,15 @@
     },
     {
       "app_version": "0.21.1",
-      "image_revision": "2",
+      "image_revision": "3",
       "name": "postgres-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:c876318e38cd4f4539a2153013db6804d3cc8f4f6e2a7808ee889eaf02cef6cb",
+      "source_digest": "sha256:5c8a8d1d70291225b690aa2d0fd9278378a41a8f729edc1466608a79a185bbd5",
       "source_image": "registry-1.docker.io/bitnamisecure/postgres-exporter:latest",
-      "target_digest": "sha256:c876318e38cd4f4539a2153013db6804d3cc8f4f6e2a7808ee889eaf02cef6cb",
+      "target_digest": "sha256:5c8a8d1d70291225b690aa2d0fd9278378a41a8f729edc1466608a79a185bbd5",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-postgres-exporter",
-      "target_tag": "0.21.1-photon-5-r2"
+      "target_tag": "0.21.1-photon-5-r3"
     },
     {
       "app_version": "18.7.0",
@@ -47,9 +47,9 @@
       "target_tag": "18.7.0-photon-5-r10"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:c5d0e14a98f640eeb3c9d58c3493ddc0a9f11eaf5d1472d961b47c1c5446271a",
   "upstream_version": "18.12.32",
-  "version": "18.12.32-inglp.r0"
+  "version": "18.12.32-inglp.r1"
 }

@@ -153,8 +153,8 @@ cloneStaticSiteFromGit:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-git
-    tag: 2.56.1-photon-5-r3
-    digest: sha256:cdac3446300900e1caa3ab137409a43237070f37742cf0c28d3ad18146b2bb81
+    tag: 2.56.1-photon-5-r4
+    digest: sha256:2b1362dc07d060a51f514f8603d79fd7c92dae173b89df6823277e0075bc92d2
     pullPolicy: IfNotPresent
     pullSecrets: []
   repository: ''
@@ -268,8 +268,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-nginx-exporter
-    tag: 1.5.4-photon-5-r0
-    digest: sha256:ea8fe459fbb1c72631e99daab4b494fa0e60d3bbf754ee75d79ff5a284fb037b
+    tag: 1.5.4-photon-5-r1
+    digest: sha256:dacc57754668262bf66d2fda0abddd4622aa83b35b4ebcb9c862afbb8060be6d
     pullPolicy: IfNotPresent
     pullSecrets: []
   port: ''
