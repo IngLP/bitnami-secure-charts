@@ -1,6 +1,6 @@
 {
   "chart": "mongodb",
-  "content_fingerprint": "sha256:78de595b68c9ca1dcadc897b25dd66a0c38589c3270e7a250418273fd15ea16e",
+  "content_fingerprint": "sha256:d52b6ef5629c711cf52d917d9861358d571215429e0568a84f60a769995bf1d0",
   "dependencies": [
     {
       "name": "common",
@@ -35,16 +35,16 @@
       "target_tag": "1.37.4-photon-5-r0"
     },
     {
-      "app_version": "3.4.0",
-      "image_revision": "2",
+      "app_version": "3.5.0",
+      "image_revision": "0",
       "name": "mcp-mongodb",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:6f5a5483c7f81dbaa22ecbda5e26a2829ec5de0515d4f50dcef46f524d92a02e",
+      "source_digest": "sha256:bf9eeb4ffec2663af2e1543fc819b465079640417962436bf40e9a85d61d2760",
       "source_image": "registry-1.docker.io/bitnamisecure/mcp-mongodb:latest",
-      "target_digest": "sha256:6f5a5483c7f81dbaa22ecbda5e26a2829ec5de0515d4f50dcef46f524d92a02e",
+      "target_digest": "sha256:bf9eeb4ffec2663af2e1543fc819b465079640417962436bf40e9a85d61d2760",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mcp-mongodb",
-      "target_tag": "3.4.0-photon-5-r2"
+      "target_tag": "3.5.0-photon-5-r0"
     },
     {
       "app_version": "9.0.9",
@@ -71,16 +71,16 @@
       "target_tag": "0.55.0-photon-5-r3"
     },
     {
-      "app_version": "1.31.10",
-      "image_revision": "2",
+      "app_version": "1.31.11",
+      "image_revision": "0",
       "name": "nginx",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:f57714bbedd0761f22434da1d084b3e1b701bed2b7cd3784be6bd8fc0c2f36f6",
+      "source_digest": "sha256:8247b8d624ed40aee8ec78875d2ff6b0f89bcace46aef7b6508f648b25f53d08",
       "source_image": "registry-1.docker.io/bitnamisecure/nginx:latest",
-      "target_digest": "sha256:f57714bbedd0761f22434da1d084b3e1b701bed2b7cd3784be6bd8fc0c2f36f6",
+      "target_digest": "sha256:8247b8d624ed40aee8ec78875d2ff6b0f89bcace46aef7b6508f648b25f53d08",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-nginx",
-      "target_tag": "1.31.10-photon-5-r2"
+      "target_tag": "1.31.11-photon-5-r0"
     },
     {
       "app_version": "5",
@@ -95,9 +95,9 @@
       "target_tag": "5-photon-5-r113"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:d07b811812124567df68800b11468ba0425fcec68b64fe45b4604f4ea206ab2d",
   "upstream_version": "20.0.26",
-  "version": "20.0.26-inglp.r0"
+  "version": "20.0.26-inglp.r1"
 }

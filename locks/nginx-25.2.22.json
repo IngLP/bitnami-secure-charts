@@ -1,0 +1,55 @@
+{
+  "chart": "nginx",
+  "content_fingerprint": "sha256:c454a4546ded2c5e0ade46fea768915d551e2e4393d97af982969397bf8decb1",
+  "dependencies": [
+    {
+      "name": "common",
+      "repository": "https://inglp.github.io/bitnami-secure-charts",
+      "upstream_version": "2.41.0",
+      "version": "2.41.0-inglp.r0"
+    }
+  ],
+  "images": [
+    {
+      "app_version": "2.56.1",
+      "image_revision": "4",
+      "name": "git",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:2b1362dc07d060a51f514f8603d79fd7c92dae173b89df6823277e0075bc92d2",
+      "source_image": "registry-1.docker.io/bitnamisecure/git:latest",
+      "target_digest": "sha256:2b1362dc07d060a51f514f8603d79fd7c92dae173b89df6823277e0075bc92d2",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-git",
+      "target_tag": "2.56.1-photon-5-r4"
+    },
+    {
+      "app_version": "1.31.11",
+      "image_revision": "0",
+      "name": "nginx",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:8247b8d624ed40aee8ec78875d2ff6b0f89bcace46aef7b6508f648b25f53d08",
+      "source_image": "registry-1.docker.io/bitnamisecure/nginx:latest",
+      "target_digest": "sha256:8247b8d624ed40aee8ec78875d2ff6b0f89bcace46aef7b6508f648b25f53d08",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-nginx",
+      "target_tag": "1.31.11-photon-5-r0"
+    },
+    {
+      "app_version": "1.5.4",
+      "image_revision": "1",
+      "name": "nginx-exporter",
+      "os_flavour": "photon-5",
+      "source_digest": "sha256:dacc57754668262bf66d2fda0abddd4622aa83b35b4ebcb9c862afbb8060be6d",
+      "source_image": "registry-1.docker.io/bitnamisecure/nginx-exporter:latest",
+      "target_digest": "sha256:dacc57754668262bf66d2fda0abddd4622aa83b35b4ebcb9c862afbb8060be6d",
+      "target_registry": "docker.io",
+      "target_repository": "inglp/bitnami-secure-nginx-exporter",
+      "target_tag": "1.5.4-photon-5-r1"
+    }
+  ],
+  "mirror_revision": 0,
+  "published": true,
+  "source_digest": "sha256:858233d68b7be46a06e133a55e6c1d80b0db944847251afdc5ebb4c41ee5f7cc",
+  "upstream_version": "25.2.22",
+  "version": "25.2.22-inglp.r0"
+}
