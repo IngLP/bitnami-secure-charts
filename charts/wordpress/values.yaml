@@ -25,8 +25,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-wordpress
-  tag: 7.2.0-photon-5-r0
-  digest: sha256:726eb71b4bbe9bd5ab6eadb71af98febaa6408ca7f4b7c9f1a0989147c548472
+  tag: 7.2.0-photon-5-r1
+  digest: sha256:d9c20f162561c469ac1509400eb3a44bee7f2d4732dfdce36957ae3e80c9288e
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false

@@ -1,6 +1,6 @@
 {
   "chart": "wordpress",
-  "content_fingerprint": "sha256:59f61c846d7768bad5577f9c3afad82a5aa475e68e009f3f876c4228e3afd105",
+  "content_fingerprint": "sha256:35e12669db752b3a6af1dc0d6989949024545a0ec8e053d78c4a387228b78cac",
   "dependencies": [
     {
       "name": "memcached",
@@ -48,20 +48,20 @@
     },
     {
       "app_version": "7.2.0",
-      "image_revision": "0",
+      "image_revision": "1",
       "name": "wordpress",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:726eb71b4bbe9bd5ab6eadb71af98febaa6408ca7f4b7c9f1a0989147c548472",
+      "source_digest": "sha256:d9c20f162561c469ac1509400eb3a44bee7f2d4732dfdce36957ae3e80c9288e",
       "source_image": "registry-1.docker.io/bitnamisecure/wordpress:latest",
-      "target_digest": "sha256:726eb71b4bbe9bd5ab6eadb71af98febaa6408ca7f4b7c9f1a0989147c548472",
+      "target_digest": "sha256:d9c20f162561c469ac1509400eb3a44bee7f2d4732dfdce36957ae3e80c9288e",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-wordpress",
-      "target_tag": "7.2.0-photon-5-r0"
+      "target_tag": "7.2.0-photon-5-r1"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:eb2319ff1fca7f1e94a0affc78f6a74fc782a18a1c83431ec3ded6b6eaaeffb4",
   "upstream_version": "34.2.16",
-  "version": "34.2.16-inglp.r0"
+  "version": "34.2.16-inglp.r1"
 }
