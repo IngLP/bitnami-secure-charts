@@ -505,8 +505,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-redis-exporter
-    tag: 1.99.0-photon-5-r3
-    digest: sha256:42cf1859ce10ab792351cbfcced1c5baf3c56d254d6745aa4443a1cae9c4e7c5
+    tag: 1.100.0-photon-5-r0
+    digest: sha256:a40de1397c8ccfe609b0077b6218067569efefe0cf0926414672e66e7a625631
     pullPolicy: IfNotPresent
     pullSecrets: []
   containerPorts:

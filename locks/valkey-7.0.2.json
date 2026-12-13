@@ -1,6 +1,6 @@
 {
   "chart": "valkey",
-  "content_fingerprint": "sha256:bbf02e15b9dac1afea3bf84eacea4864056353a0e817302c4eb10c1c89c68a5c",
+  "content_fingerprint": "sha256:7b1ca6ece52e04b3fdeb4084ea953b5923b6d7730203a77484ceb9a1942fb8e2",
   "dependencies": [
     {
       "name": "common",
@@ -35,16 +35,16 @@
       "target_tag": "5-photon-5-r113"
     },
     {
-      "app_version": "1.99.0",
-      "image_revision": "3",
+      "app_version": "1.100.0",
+      "image_revision": "0",
       "name": "redis-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:42cf1859ce10ab792351cbfcced1c5baf3c56d254d6745aa4443a1cae9c4e7c5",
+      "source_digest": "sha256:a40de1397c8ccfe609b0077b6218067569efefe0cf0926414672e66e7a625631",
       "source_image": "registry-1.docker.io/bitnamisecure/redis-exporter:latest",
-      "target_digest": "sha256:42cf1859ce10ab792351cbfcced1c5baf3c56d254d6745aa4443a1cae9c4e7c5",
+      "target_digest": "sha256:a40de1397c8ccfe609b0077b6218067569efefe0cf0926414672e66e7a625631",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-redis-exporter",
-      "target_tag": "1.99.0-photon-5-r3"
+      "target_tag": "1.100.0-photon-5-r0"
     },
     {
       "app_version": "9.2.2",
@@ -71,9 +71,9 @@
       "target_tag": "9.2.2-photon-5-r0"
     }
   ],
-  "mirror_revision": 0,
+  "mirror_revision": 1,
   "published": true,
   "source_digest": "sha256:c992bbff43c386ff14610aa1127df7e247a1125c13d72dfb0e9156af17573478",
   "upstream_version": "7.0.2",
-  "version": "7.0.2-inglp.r0"
+  "version": "7.0.2-inglp.r1"
 }

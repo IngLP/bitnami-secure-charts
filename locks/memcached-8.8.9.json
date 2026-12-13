@@ -1,6 +1,6 @@
 {
   "chart": "memcached",
-  "content_fingerprint": "sha256:738d5b419ebd15531efbce2b7376b2a4e0ee0b5e075cfe7a7edde3e93d25afbc",
+  "content_fingerprint": "sha256:e7bcfa515851855c2e617698c9a965c7fc4c948e7ae57d6e3b428f009abceaaf",
   "dependencies": [
     {
       "name": "common",
@@ -11,16 +11,16 @@
   ],
   "images": [
     {
-      "app_version": "1.6.46",
-      "image_revision": "1",
+      "app_version": "1.6.47",
+      "image_revision": "0",
       "name": "memcached",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:374351ac025680f147dabffb41f6190318ba0764572fc79628a611aeb8e62b9f",
+      "source_digest": "sha256:cadf78711198c1150ca9b5235dc3eb4522a46e33de5d4625ae9119d3913b6d20",
       "source_image": "registry-1.docker.io/bitnamisecure/memcached:latest",
-      "target_digest": "sha256:374351ac025680f147dabffb41f6190318ba0764572fc79628a611aeb8e62b9f",
+      "target_digest": "sha256:cadf78711198c1150ca9b5235dc3eb4522a46e33de5d4625ae9119d3913b6d20",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-memcached",
-      "target_tag": "1.6.46-photon-5-r1"
+      "target_tag": "1.6.47-photon-5-r0"
     },
     {
       "app_version": "0.18.0",
@@ -47,9 +47,9 @@
       "target_tag": "5-photon-5-r113"
     }
   ],
-  "mirror_revision": 2,
+  "mirror_revision": 3,
   "published": true,
   "source_digest": "sha256:d40fda69197b1c3511c53f5e00e94d3bbe5f55cc08f1e48546d5fb0839a142f3",
   "upstream_version": "8.8.9",
-  "version": "8.8.9-inglp.r2"
+  "version": "8.8.9-inglp.r3"
 }

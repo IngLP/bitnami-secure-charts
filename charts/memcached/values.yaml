@@ -25,8 +25,8 @@ diagnosticMode:
 image:
   registry: docker.io
   repository: inglp/bitnami-secure-memcached
-  tag: 1.6.46-photon-5-r1
-  digest: sha256:374351ac025680f147dabffb41f6190318ba0764572fc79628a611aeb8e62b9f
+  tag: 1.6.47-photon-5-r0
+  digest: sha256:cadf78711198c1150ca9b5235dc3eb4522a46e33de5d4625ae9119d3913b6d20
   pullPolicy: IfNotPresent
   pullSecrets: []
   debug: false
