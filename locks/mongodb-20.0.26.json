@@ -1,6 +1,6 @@
 {
   "chart": "mongodb",
-  "content_fingerprint": "sha256:d52b6ef5629c711cf52d917d9861358d571215429e0568a84f60a769995bf1d0",
+  "content_fingerprint": "sha256:50bac19cef0a24b65f8044f9a4f62496323527a6a9783d516495e4ba18cab466",
   "dependencies": [
     {
       "name": "common",
@@ -35,16 +35,16 @@
       "target_tag": "1.37.4-photon-5-r0"
     },
     {
-      "app_version": "3.5.0",
+      "app_version": "3.6.0",
       "image_revision": "0",
       "name": "mcp-mongodb",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:bf9eeb4ffec2663af2e1543fc819b465079640417962436bf40e9a85d61d2760",
+      "source_digest": "sha256:2be2fb43a795c12f744fe046668ba0f7f821f5f7137feba12b188617282fc3c8",
       "source_image": "registry-1.docker.io/bitnamisecure/mcp-mongodb:latest",
-      "target_digest": "sha256:bf9eeb4ffec2663af2e1543fc819b465079640417962436bf40e9a85d61d2760",
+      "target_digest": "sha256:2be2fb43a795c12f744fe046668ba0f7f821f5f7137feba12b188617282fc3c8",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mcp-mongodb",
-      "target_tag": "3.5.0-photon-5-r0"
+      "target_tag": "3.6.0-photon-5-r0"
     },
     {
       "app_version": "9.0.9",
@@ -59,16 +59,16 @@
       "target_tag": "9.0.9-photon-5-r0"
     },
     {
-      "app_version": "0.55.0",
-      "image_revision": "3",
+      "app_version": "0.56.0",
+      "image_revision": "0",
       "name": "mongodb-exporter",
       "os_flavour": "photon-5",
-      "source_digest": "sha256:80cb194ddf324420dcb00ac73a8ad2f813fca54abfb6e39b30c05680877703b3",
+      "source_digest": "sha256:0710dcbff1b88e2f1558d936098e8817c72e83df8ed6cf8109c98568c5a14a11",
       "source_image": "registry-1.docker.io/bitnamisecure/mongodb-exporter:latest",
-      "target_digest": "sha256:80cb194ddf324420dcb00ac73a8ad2f813fca54abfb6e39b30c05680877703b3",
+      "target_digest": "sha256:0710dcbff1b88e2f1558d936098e8817c72e83df8ed6cf8109c98568c5a14a11",
       "target_registry": "docker.io",
       "target_repository": "inglp/bitnami-secure-mongodb-exporter",
-      "target_tag": "0.55.0-photon-5-r3"
+      "target_tag": "0.56.0-photon-5-r0"
     },
     {
       "app_version": "1.31.11",
@@ -95,9 +95,9 @@
       "target_tag": "5-photon-5-r113"
     }
   ],
-  "mirror_revision": 1,
+  "mirror_revision": 2,
   "published": true,
   "source_digest": "sha256:d07b811812124567df68800b11468ba0425fcec68b64fe45b4604f4ea206ab2d",
   "upstream_version": "20.0.26",
-  "version": "20.0.26-inglp.r1"
+  "version": "20.0.26-inglp.r2"
 }

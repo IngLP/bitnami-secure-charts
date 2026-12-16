@@ -650,8 +650,8 @@ metrics:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-mongodb-exporter
-    tag: 0.55.0-photon-5-r3
-    digest: sha256:80cb194ddf324420dcb00ac73a8ad2f813fca54abfb6e39b30c05680877703b3
+    tag: 0.56.0-photon-5-r0
+    digest: sha256:0710dcbff1b88e2f1558d936098e8817c72e83df8ed6cf8109c98568c5a14a11
     pullPolicy: IfNotPresent
     pullSecrets: []
   username: ''
@@ -735,8 +735,8 @@ mcp:
   image:
     registry: docker.io
     repository: inglp/bitnami-secure-mcp-mongodb
-    tag: 3.5.0-photon-5-r0
-    digest: sha256:bf9eeb4ffec2663af2e1543fc819b465079640417962436bf40e9a85d61d2760
+    tag: 3.6.0-photon-5-r0
+    digest: sha256:2be2fb43a795c12f744fe046668ba0f7f821f5f7137feba12b188617282fc3c8
     pullPolicy: IfNotPresent
     pullSecrets: []
   containerPorts:
