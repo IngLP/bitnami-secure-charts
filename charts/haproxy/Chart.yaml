@@ -1,13 +1,13 @@
 annotations:
   fips: 'true'
-  images: "- name: haproxy\n  version: 3.4.9\n  image: registry-1.docker.io/bitnamisecure/haproxy:latest\n"
+  images: "- name: haproxy\n  version: 3.4.10\n  image: registry-1.docker.io/bitnamisecure/haproxy:latest\n"
   licenses: Apache-2.0
   tanzuCategory: clusterUtility
-  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/haproxy:4.2.30
-  inglp.bitnami-secure-mirror/source-digest: sha256:f684fab5bcdbcd9e6020135f4315a5ae6fbc3de71219372ceb73d3344484d9ca
-  inglp.bitnami-secure-mirror/upstream-version: 4.2.30
+  inglp.bitnami-secure-mirror/source-chart: registry-1.docker.io/bitnamichartssecure/haproxy:4.2.31
+  inglp.bitnami-secure-mirror/source-digest: sha256:cd115ed399b133331ebdd1e666ceb55d046a24722418d2f53d7278848ba5900f
+  inglp.bitnami-secure-mirror/upstream-version: 4.2.31
 apiVersion: v2
-appVersion: 3.4.9
+appVersion: 3.4.10
 dependencies:
 - name: common
   repository: https://inglp.github.io/bitnami-secure-charts
@@ -29,4 +29,4 @@ maintainers:
 name: haproxy
 sources:
 - https://github.com/bitnami/charts/tree/main/bitnami/haproxy
-version: 4.2.30-inglp.r0
+version: 4.2.31-inglp.r0
